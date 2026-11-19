@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 275,
+  "experience": 1.0,
+  "group": "dragon_bismuth",
+  "ingredient": {
+    "item": "hatchdragons:dragon_bismuth_deepslate_ore"
+  },
+  "result": {
+    "id": "hatchdragons:dragon_bismuth"
+  }
+}

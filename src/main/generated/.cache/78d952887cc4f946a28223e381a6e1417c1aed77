@@ -1,0 +1,5 @@
+// 1.21.1	2026-11-19T13:17:06.1567122	Hatch Dragons/Tags for minecraft:block
+c21d78b973a723e5dc6387d5a209e538b1a6dd3b data\minecraft\tags\block\needs_iron_tool.json
+cb30fc72a88701190f278c3110040354e422dd18 data\minecraft\tags\block\mineable\pickaxe.json
+4351ce4a328e1e25cc05aeb518e22ba9524ed0ee data\minecraft\tags\block\needs_diamond_tool.json
+2c171efc3b71f259eb37ac9e24c010443920ed00 data\minecraft\tags\block\needs_stone_tool.json

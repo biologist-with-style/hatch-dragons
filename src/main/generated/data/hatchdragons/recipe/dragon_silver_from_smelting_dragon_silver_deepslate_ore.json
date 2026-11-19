@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 225,
+  "experience": 0.5,
+  "group": "dragon_silver",
+  "ingredient": {
+    "item": "hatchdragons:dragon_silver_deepslate_ore"
+  },
+  "result": {
+    "id": "hatchdragons:dragon_silver"
+  }
+}

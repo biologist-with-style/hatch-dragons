@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 125,
+  "experience": 0.75,
+  "group": "dragon_gold",
+  "ingredient": {
+    "item": "hatchdragons:dragon_gold_deepslate_ore"
+  },
+  "result": {
+    "id": "hatchdragons:dragon_gold"
+  }
+}
