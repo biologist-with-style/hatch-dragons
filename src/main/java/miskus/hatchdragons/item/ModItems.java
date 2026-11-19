@@ -16,6 +16,8 @@ public class ModItems {
     public static final Item DRAGON_SILVER = registerItem("dragon_silver", new Item(new Item.Settings()));
     public static final Item DRAGON_GOLD = registerItem("dragon_gold", new Item(new Item.Settings()));
     public static final Item DRAGON_BISMUTH = registerItem("dragon_bismuth", new Item(new Item.Settings()));
+    public static final Item DRAGON_FRUIT = registerItem("dragon_fruit", new Item(new Item.Settings().food(ModFoodComponents.DRAGON_FRUIT)));
+
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(HatchDragons.MOD_ID, name), item);
     }

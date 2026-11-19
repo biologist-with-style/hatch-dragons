@@ -35,6 +35,7 @@ public class ModItemGroups {
                         entries.add(ModItems.DRAGON_SILVER);
                         entries.add(ModItems.DRAGON_GOLD);
                         entries.add(ModItems.DRAGON_BISMUTH);
+                        entries.add(ModItems.DRAGON_FRUIT);
                       })
 
                     .build());
