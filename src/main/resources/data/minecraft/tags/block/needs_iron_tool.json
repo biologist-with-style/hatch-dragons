@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "hatchdragons:dragon_silver_ore",
+    "hatchdragons:dragon_gold_ore",
+    "hatchdragons:dragon_silver_deepslate_ore",
+    "hatchdragons:dragon_gold_deepslate_ore"
+  ]
+}

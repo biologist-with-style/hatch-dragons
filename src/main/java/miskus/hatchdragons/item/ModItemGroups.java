@@ -1,0 +1,45 @@
+package miskus.hatchdragons.item;
+
+import miskus.hatchdragons.HatchDragons;
+import miskus.hatchdragons.block.ModBlocks;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.ItemStack;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.text.Text;
+import net.minecraft.util.Identifier;
+
+public class ModItemGroups {
+    public static final ItemGroup HATCH_DRAGONS_GROUP = Registry.register(Registries.ITEM_GROUP,
+            Identifier.of(HatchDragons.MOD_ID, "hatch_dragons_group"),
+            FabricItemGroup.builder().icon(() -> new ItemStack(ModItems.COMMON_SCALE))
+                    .displayName(Text.translatable("itemgroup.hatchdragons.hatch_dragons_items"))
+                    .entries((displayContext, entries) -> {
+                        entries.add(ModBlocks.ANCIENT_CARVED_STONE);
+                        entries.add(ModBlocks.DRAGON_IRON_ORE);
+                        entries.add(ModBlocks.DRAGON_BRONZE_ORE);
+                        entries.add(ModBlocks.DRAGON_SILVER_ORE);
+                        entries.add(ModBlocks.DRAGON_GOLD_ORE);
+                        entries.add(ModBlocks.DRAGON_BISMUTH_ORE);
+                        entries.add(ModBlocks.DRAGON_IRON_DEEPSLATE_ORE);
+                        entries.add(ModBlocks.DRAGON_BRONZE_DEEPSLATE_ORE);
+                        entries.add(ModBlocks.DRAGON_SILVER_DEEPSLATE_ORE);
+                        entries.add(ModBlocks.DRAGON_GOLD_DEEPSLATE_ORE);
+                        entries.add(ModBlocks.DRAGON_BISMUTH_DEEPSLATE_ORE);
+                        entries.add(ModBlocks.DRAGON_BISMUTH_BLOCK);
+                        entries.add(ModItems.COMMON_SCALE);
+                        entries.add(ModItems.RADIANT_SCALE);
+                        entries.add(ModItems.DRAGON_IRON);
+                        entries.add(ModItems.DRAGON_BRONZE);
+                        entries.add(ModItems.DRAGON_SILVER);
+                        entries.add(ModItems.DRAGON_GOLD);
+                        entries.add(ModItems.DRAGON_BISMUTH);
+                      })
+
+                    .build());
+
+    public static void registerItemGroups(){
+        HatchDragons.LOGGER.info("Registering Item Groups for" + HatchDragons.MOD_ID);
+    }
+}

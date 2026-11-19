@@ -1,0 +1,24 @@
+{
+  "itemgroup.hatchdragons.hatch_dragons_items": "Hatch Dragons",
+
+  "block.hatchdragons.ancient_carved_stone": "Ancient Carved Stone",
+  "block.hatchdragons.dragon_iron_ore": "Dragon Iron Ore",
+  "block.hatchdragons.dragon_bronze_ore": "Dragon Bronze Ore",
+  "block.hatchdragons.dragon_silver_ore": "Dragon Silver Ore",
+  "block.hatchdragons.dragon_gold_ore": "Dragon Gold Ore",
+  "block.hatchdragons.dragon_bismuth_ore": "Dragon Bismuth Ore",
+  "block.hatchdragons.dragon_iron_deepslate_ore": "Dragon Iron Deepslate Ore",
+  "block.hatchdragons.dragon_bronze_deepslate_ore": "Dragon Bronze Deepslate Ore",
+  "block.hatchdragons.dragon_silver_deepslate_ore": "Dragon Silver Deepslate Ore",
+  "block.hatchdragons.dragon_gold_deepslate_ore": "Dragon Gold Deepslate Ore",
+  "block.hatchdragons.dragon_bismuth_deepslate_ore": "Dragon Bismuth Deepslate Ore",
+  "block.hatchdragons.dragon_bismuth_block": "Dragon Bismuth Block",
+
+  "item.hatchdragons.common_scale": "Common Scale",
+  "item.hatchdragons.dragon_bismuth": "Dragon Bismuth",
+  "item.hatchdragons.dragon_bronze": "Dragon Bronze",
+  "item.hatchdragons.dragon_gold": "Dragon Gold",
+  "item.hatchdragons.dragon_iron": "Dragon Iron",
+  "item.hatchdragons.dragon_silver": "Dragon Silver",
+  "item.hatchdragons.radiant_scale": "Radiant Scale"
+}

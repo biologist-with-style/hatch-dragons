@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "hatchdragons",
+	"version": "${version}",
+	"name": "Hatch Dragons",
+	"description": "Explore dozens of dragon species in your Minecraft world! Find them, tame them, ride them, catch them all!",
+	"authors": [
+		"Miskus"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/hatchdragons/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"miskus.hatchdragons.HatchDragons"
+		],
+		"fabric-datagen": [
+			"miskus.hatchdragons.HatchDragonsDataGenerator"
+		],
+      "client": [
+        "miskus.hatchdragons.HatchDragonsClient"
+      ]
+	},
+	"mixins": [
+      "hatchdragons.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

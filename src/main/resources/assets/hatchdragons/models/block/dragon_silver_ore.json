@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "hatchdragons:block/dragon_silver_ore"
+  }
+}

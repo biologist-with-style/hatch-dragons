@@ -1,0 +1,28 @@
+package miskus.hatchdragons;
+
+import miskus.hatchdragons.block.ModBlocks;
+import miskus.hatchdragons.item.ModItemGroups;
+import miskus.hatchdragons.item.ModItems;
+import net.fabricmc.api.ModInitializer;
+
+import net.minecraft.util.Identifier;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+public class HatchDragons implements ModInitializer {
+	public static final String MOD_ID = "hatchdragons";
+	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+
+	@Override
+	public void onInitialize() {
+        ModItemGroups.registerItemGroups();
+
+        ModItems.registerModItems();
+        ModBlocks.registerModBlocks();
+	}
+
+	public static Identifier id(String path) {
+		return Identifier.of(MOD_ID, path);
+	}
+}
