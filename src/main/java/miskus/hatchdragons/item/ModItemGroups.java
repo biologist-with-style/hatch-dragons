@@ -16,7 +16,6 @@ public class ModItemGroups {
             FabricItemGroup.builder().icon(() -> new ItemStack(ModItems.COMMON_SCALE))
                     .displayName(Text.translatable("itemgroup.hatchdragons.hatch_dragons_items"))
                     .entries((displayContext, entries) -> {
-                        entries.add(ModBlocks.ANCIENT_CARVED_STONE);
                         entries.add(ModBlocks.DRAGON_IRON_ORE);
                         entries.add(ModBlocks.DRAGON_BRONZE_ORE);
                         entries.add(ModBlocks.DRAGON_SILVER_ORE);
@@ -32,6 +31,15 @@ public class ModItemGroups {
                         entries.add(ModBlocks.DRAGON_SILVER_BLOCK);
                         entries.add(ModBlocks.DRAGON_GOLD_BLOCK);
                         entries.add(ModBlocks.DRAGON_BISMUTH_BLOCK);
+                        entries.add(ModBlocks.ANCIENT_STONE);
+                        entries.add(ModBlocks.POLISHED_ANCIENT_STONE);
+                        entries.add(ModBlocks.ANCIENT_STONE_BRICKS);
+                        entries.add(ModBlocks.CHISELED_ANCIENT_STONE);
+                        entries.add(ModBlocks.ANCIENT_STONE_STAIRS);
+                        entries.add(ModBlocks.ANCIENT_STONE_SLAB);
+                        entries.add(ModBlocks.ANCIENT_STONE_WALL);
+                        entries.add(ModBlocks.ANCIENT_STONE_PRESSURE_PLATE);
+                        entries.add(ModBlocks.ANCIENT_STONE_BUTTON);
                         entries.add(ModItems.COMMON_SCALE);
                         entries.add(ModItems.RADIANT_SCALE);
                         entries.add(ModItems.DRAGON_IRON);

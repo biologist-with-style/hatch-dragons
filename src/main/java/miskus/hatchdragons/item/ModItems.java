@@ -23,15 +23,5 @@ public class ModItems {
     }
     public static void registerModItems() {
         HatchDragons.LOGGER.info("Registering Mod Items for " + HatchDragons.MOD_ID);
-
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
-            entries.add(COMMON_SCALE);
-            entries.add(RADIANT_SCALE);
-            entries.add(DRAGON_IRON);
-            entries.add(DRAGON_BRONZE);
-            entries.add(DRAGON_SILVER);
-            entries.add(DRAGON_GOLD);
-            entries.add(DRAGON_BISMUTH);
-        });
     }
 }

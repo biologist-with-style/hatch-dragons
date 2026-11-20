@@ -1,6 +1,9 @@
 {
   "values": [
-    "hatchdragons:ancient_carved_stone",
+    "hatchdragons:ancient_stone",
+    "hatchdragons:polished_ancient_stone",
+    "hatchdragons:ancient_stone_bricks",
+    "hatchdragons:chiseled_ancient_stone",
     "hatchdragons:dragon_iron_ore",
     "hatchdragons:dragon_bronze_ore",
     "hatchdragons:dragon_silver_ore",

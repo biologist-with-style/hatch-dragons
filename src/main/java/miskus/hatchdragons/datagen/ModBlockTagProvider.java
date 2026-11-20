@@ -16,7 +16,10 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
     @Override
     protected void configure(RegistryWrapper.WrapperLookup lookup) {
         getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
-                .add(ModBlocks.ANCIENT_CARVED_STONE)
+                .add(ModBlocks.ANCIENT_STONE)
+                .add(ModBlocks.POLISHED_ANCIENT_STONE)
+                .add(ModBlocks.ANCIENT_STONE_BRICKS)
+                .add(ModBlocks.CHISELED_ANCIENT_STONE)
                 .add(ModBlocks.DRAGON_IRON_ORE)
                 .add(ModBlocks.DRAGON_BRONZE_ORE)
                 .add(ModBlocks.DRAGON_SILVER_ORE)
@@ -34,7 +37,10 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.DRAGON_BISMUTH_BLOCK);
 
         getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
-                .add(ModBlocks.ANCIENT_CARVED_STONE)
+                .add(ModBlocks.ANCIENT_STONE)
+                .add(ModBlocks.POLISHED_ANCIENT_STONE)
+                .add(ModBlocks.ANCIENT_STONE_BRICKS)
+                .add(ModBlocks.CHISELED_ANCIENT_STONE)
                 .add(ModBlocks.DRAGON_IRON_ORE)
                 .add(ModBlocks.DRAGON_BRONZE_ORE)
                 .add(ModBlocks.DRAGON_IRON_DEEPSLATE_ORE)
@@ -54,5 +60,8 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.DRAGON_BISMUTH_ORE)
                 .add(ModBlocks.DRAGON_BISMUTH_DEEPSLATE_ORE)
                 .add(ModBlocks.DRAGON_BISMUTH_BLOCK);
+
+        getOrCreateTagBuilder(BlockTags.WALLS)
+                .add(ModBlocks.ANCIENT_STONE_WALL);
     }
 }

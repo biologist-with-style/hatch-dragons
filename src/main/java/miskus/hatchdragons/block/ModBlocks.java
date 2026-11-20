@@ -2,9 +2,7 @@ package miskus.hatchdragons.block;
 
 import miskus.hatchdragons.HatchDragons;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
-import net.minecraft.block.AbstractBlock;
-import net.minecraft.block.Block;
-import net.minecraft.block.ExperienceDroppingBlock;
+import net.minecraft.block.*;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
@@ -16,9 +14,30 @@ import net.minecraft.util.math.intprovider.UniformIntProvider;
 
 public class ModBlocks {
 
-    public static final Block ANCIENT_CARVED_STONE = registerBlock("ancient_carved_stone",
+    public static final Block ANCIENT_STONE = registerBlock("ancient_stone",
+            new Block(AbstractBlock.Settings.create().strength(4f)
+                    .requiresTool().sounds(BlockSoundGroup.STONE)));
+    public static final Block POLISHED_ANCIENT_STONE = registerBlock("polished_ancient_stone",
+            new Block(AbstractBlock.Settings.create().strength(4f)
+                    .requiresTool().sounds(BlockSoundGroup.STONE)));
+    public static final Block ANCIENT_STONE_BRICKS = registerBlock("ancient_stone_bricks",
+            new Block(AbstractBlock.Settings.create().strength(4f)
+                    .requiresTool().sounds(BlockSoundGroup.STONE)));
+    public static final Block CHISELED_ANCIENT_STONE = registerBlock("chiseled_ancient_stone",
         new Block(AbstractBlock.Settings.create().strength(4f)
                 .requiresTool().sounds(BlockSoundGroup.STONE)));
+
+    public static final Block ANCIENT_STONE_STAIRS = registerBlock("ancient_stone_stairs",
+            new StairsBlock(ModBlocks.ANCIENT_STONE_BRICKS.getDefaultState(),
+                    AbstractBlock.Settings.create().strength(3f).requiresTool()));
+    public static final Block ANCIENT_STONE_SLAB = registerBlock("ancient_stone_slab",
+            new SlabBlock(AbstractBlock.Settings.create().strength(3f).requiresTool()));
+    public static final Block ANCIENT_STONE_BUTTON = registerBlock("ancient_stone_button",
+            new ButtonBlock(BlockSetType.IRON,10, AbstractBlock.Settings.create().strength(2f).requiresTool().noCollision()));
+    public static final Block ANCIENT_STONE_PRESSURE_PLATE = registerBlock("ancient_stone_pressure_plate",
+            new PressurePlateBlock(BlockSetType.IRON, AbstractBlock.Settings.create().strength(3f).requiresTool()));
+    public static final Block ANCIENT_STONE_WALL = registerBlock("ancient_stone_wall",
+            new WallBlock(AbstractBlock.Settings.create().strength(3f).requiresTool()));
 
     public static final Block DRAGON_IRON_ORE = registerBlock("dragon_iron_ore",
             new ExperienceDroppingBlock(UniformIntProvider.create(1,3),AbstractBlock.Settings.create().strength(3f)
@@ -81,20 +100,5 @@ public class ModBlocks {
     public static void registerModBlocks() {
         HatchDragons.LOGGER.info("Registering Mod Blocks for" + HatchDragons.MOD_ID);
 
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
-            entries.add(ModBlocks.ANCIENT_CARVED_STONE);
-            entries.add(ModBlocks.DRAGON_IRON_ORE);
-            entries.add(ModBlocks.DRAGON_BRONZE_ORE);
-            entries.add(ModBlocks.DRAGON_SILVER_ORE);
-            entries.add(ModBlocks.DRAGON_GOLD_ORE);
-            entries.add(ModBlocks.DRAGON_BISMUTH_ORE);
-            entries.add(ModBlocks.DRAGON_IRON_DEEPSLATE_ORE);
-            entries.add(ModBlocks.DRAGON_BRONZE_DEEPSLATE_ORE);
-            entries.add(ModBlocks.DRAGON_SILVER_DEEPSLATE_ORE);
-            entries.add(ModBlocks.DRAGON_GOLD_DEEPSLATE_ORE);
-            entries.add(ModBlocks.DRAGON_BISMUTH_DEEPSLATE_ORE);
-            entries.add(ModBlocks.DRAGON_BISMUTH_BLOCK);
-
-        });
     }
 }

@@ -1,7 +1,16 @@
 {
   "itemgroup.hatchdragons.hatch_dragons_items": "Hatch Dragons",
 
-  "block.hatchdragons.ancient_carved_stone": "Ancient Carved Stone",
+  "block.hatchdragons.ancient_stone": "Ancient Stone",
+  "block.hatchdragons.polished_ancient_stone": "Polished Ancient Stone",
+  "block.hatchdragons.ancient_stone_bricks": "Ancient Stone Bricks",
+  "block.hatchdragons.chiseled_ancient_stone": "Chiseled Ancient Stone",
+  "block.hatchdragons.ancient_stone_stairs": "Ancient Stone Stairs",
+  "block.hatchdragons.ancient_stone_slab": "Ancient Stone Slab",
+  "block.hatchdragons.ancient_stone_wall": "Ancient Stone Wall",
+  "block.hatchdragons.ancient_stone_pressure_plate": "Ancient Stone Pressure Plate",
+  "block.hatchdragons.ancient_stone_button": "Ancient Stone Button",
+
   "block.hatchdragons.dragon_iron_ore": "Dragon Iron Ore",
   "block.hatchdragons.dragon_bronze_ore": "Dragon Bronze Ore",
   "block.hatchdragons.dragon_silver_ore": "Dragon Silver Ore",

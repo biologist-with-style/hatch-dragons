@@ -16,7 +16,19 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
 
-        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ANCIENT_CARVED_STONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ANCIENT_STONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.POLISHED_ANCIENT_STONE);
+        BlockStateModelGenerator.BlockTexturePool ancientStoneBricksPool =
+                blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.ANCIENT_STONE_BRICKS);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHISELED_ANCIENT_STONE);
+
+        ancientStoneBricksPool.stairs(ModBlocks.ANCIENT_STONE_STAIRS);
+        ancientStoneBricksPool.slab(ModBlocks.ANCIENT_STONE_SLAB);
+        ancientStoneBricksPool.wall(ModBlocks.ANCIENT_STONE_WALL);
+        ancientStoneBricksPool.pressurePlate(ModBlocks.ANCIENT_STONE_PRESSURE_PLATE);
+        ancientStoneBricksPool.button(ModBlocks.ANCIENT_STONE_BUTTON);
+
+
 
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_IRON_ORE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_BRONZE_ORE);
