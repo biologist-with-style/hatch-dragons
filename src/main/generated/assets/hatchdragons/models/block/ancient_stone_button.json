@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "hatchdragons:block/ancient_stone_bricks"
+  }
+}

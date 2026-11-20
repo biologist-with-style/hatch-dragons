@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side",
+  "textures": {
+    "wall": "hatchdragons:block/ancient_stone_bricks"
+  }
+}

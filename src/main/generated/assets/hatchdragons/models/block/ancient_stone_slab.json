@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "hatchdragons:block/ancient_stone_bricks",
+    "side": "hatchdragons:block/ancient_stone_bricks",
+    "top": "hatchdragons:block/ancient_stone_bricks"
+  }
+}
