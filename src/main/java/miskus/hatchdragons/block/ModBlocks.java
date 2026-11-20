@@ -52,6 +52,18 @@ public class ModBlocks {
             new ExperienceDroppingBlock(UniformIntProvider.create(10,15),AbstractBlock.Settings.create().strength(9.5f)
                     .requiresTool().sounds(BlockSoundGroup.DEEPSLATE)));
 
+    public static final Block DRAGON_IRON_BLOCK = registerBlock("dragon_iron_block",
+            new Block(AbstractBlock.Settings.create().strength(3f)
+                    .requiresTool().sounds(BlockSoundGroup.METAL)));
+    public static final Block DRAGON_BRONZE_BLOCK = registerBlock("dragon_bronze_block",
+            new Block(AbstractBlock.Settings.create().strength(4f)
+                    .requiresTool().sounds(BlockSoundGroup.METAL)));
+    public static final Block DRAGON_SILVER_BLOCK = registerBlock("dragon_silver_block",
+            new Block(AbstractBlock.Settings.create().strength(5f)
+                    .requiresTool().sounds(BlockSoundGroup.METAL)));
+    public static final Block DRAGON_GOLD_BLOCK = registerBlock("dragon_gold_block",
+            new Block(AbstractBlock.Settings.create().strength(6f)
+                    .requiresTool().sounds(BlockSoundGroup.METAL)));
     public static final Block DRAGON_BISMUTH_BLOCK = registerBlock("dragon_bismuth_block",
             new Block(AbstractBlock.Settings.create().strength(8f)
                     .requiresTool().sounds(BlockSoundGroup.AMETHYST_BLOCK)));

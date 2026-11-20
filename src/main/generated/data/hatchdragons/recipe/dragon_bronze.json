@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "hatchdragons:dragon_bronze_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "hatchdragons:dragon_bronze"
+  }
+}

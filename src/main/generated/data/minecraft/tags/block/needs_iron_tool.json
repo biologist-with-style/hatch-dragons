@@ -3,6 +3,8 @@
     "hatchdragons:dragon_silver_ore",
     "hatchdragons:dragon_gold_ore",
     "hatchdragons:dragon_silver_deepslate_ore",
-    "hatchdragons:dragon_gold_deepslate_ore"
+    "hatchdragons:dragon_gold_deepslate_ore",
+    "hatchdragons:dragon_silver_block",
+    "hatchdragons:dragon_gold_block"
   ]
 }

@@ -27,6 +27,10 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
     @Override
     public void generate() {
         addDrop(ModBlocks.ANCIENT_CARVED_STONE);
+        addDrop(ModBlocks.DRAGON_IRON_BLOCK);
+        addDrop(ModBlocks.DRAGON_BRONZE_BLOCK);
+        addDrop(ModBlocks.DRAGON_SILVER_BLOCK);
+        addDrop(ModBlocks.DRAGON_GOLD_BLOCK);
         addDrop(ModBlocks.DRAGON_BISMUTH_BLOCK);
 
         addDrop(ModBlocks.DRAGON_IRON_ORE, oreDrops(ModBlocks.DRAGON_IRON_ORE, ModItems.DRAGON_IRON));

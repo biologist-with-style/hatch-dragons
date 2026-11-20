@@ -1,5 +1,5 @@
-// 1.21.1	2026-11-19T13:17:06.1567122	Hatch Dragons/Tags for minecraft:block
-c21d78b973a723e5dc6387d5a209e538b1a6dd3b data\minecraft\tags\block\needs_iron_tool.json
-cb30fc72a88701190f278c3110040354e422dd18 data\minecraft\tags\block\mineable\pickaxe.json
+// 1.21.1	2026-11-20T02:29:33.7838749	Hatch Dragons/Tags for minecraft:block
+daa16fbc813427e2e4554e588f8b67cd46a06a92 data\minecraft\tags\block\needs_iron_tool.json
+09b1460afc1b5bbb034c5d04c00062dd4ff344c8 data\minecraft\tags\block\mineable\pickaxe.json
 4351ce4a328e1e25cc05aeb518e22ba9524ed0ee data\minecraft\tags\block\needs_diamond_tool.json
-2c171efc3b71f259eb37ac9e24c010443920ed00 data\minecraft\tags\block\needs_stone_tool.json
+5c053ac4932faa1b47e85e36f889cc716a5181af data\minecraft\tags\block\needs_stone_tool.json

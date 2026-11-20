@@ -12,6 +12,11 @@
   "block.hatchdragons.dragon_silver_deepslate_ore": "Dragon Silver Deepslate Ore",
   "block.hatchdragons.dragon_gold_deepslate_ore": "Dragon Gold Deepslate Ore",
   "block.hatchdragons.dragon_bismuth_deepslate_ore": "Dragon Bismuth Deepslate Ore",
+
+  "block.hatchdragons.dragon_iron_block": "Dragon Iron Block",
+  "block.hatchdragons.dragon_bronze_block": "Dragon Bronze Block",
+  "block.hatchdragons.dragon_silver_block": "Dragon Silver Block",
+  "block.hatchdragons.dragon_gold_block": "Dragon Gold Block",
   "block.hatchdragons.dragon_bismuth_block": "Dragon Bismuth Block",
 
   "item.hatchdragons.common_scale": "Common Scale",

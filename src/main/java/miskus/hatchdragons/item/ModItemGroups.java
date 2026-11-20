@@ -27,6 +27,10 @@ public class ModItemGroups {
                         entries.add(ModBlocks.DRAGON_SILVER_DEEPSLATE_ORE);
                         entries.add(ModBlocks.DRAGON_GOLD_DEEPSLATE_ORE);
                         entries.add(ModBlocks.DRAGON_BISMUTH_DEEPSLATE_ORE);
+                        entries.add(ModBlocks.DRAGON_IRON_BLOCK);
+                        entries.add(ModBlocks.DRAGON_BRONZE_BLOCK);
+                        entries.add(ModBlocks.DRAGON_SILVER_BLOCK);
+                        entries.add(ModBlocks.DRAGON_GOLD_BLOCK);
                         entries.add(ModBlocks.DRAGON_BISMUTH_BLOCK);
                         entries.add(ModItems.COMMON_SCALE);
                         entries.add(ModItems.RADIANT_SCALE);

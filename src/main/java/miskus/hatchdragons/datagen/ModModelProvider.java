@@ -30,6 +30,10 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_GOLD_DEEPSLATE_ORE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_BISMUTH_DEEPSLATE_ORE);
 
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_IRON_BLOCK);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_BRONZE_BLOCK);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_SILVER_BLOCK);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_GOLD_BLOCK);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_BISMUTH_BLOCK);
     }
 

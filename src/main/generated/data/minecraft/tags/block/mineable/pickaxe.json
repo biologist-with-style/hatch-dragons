@@ -11,6 +11,10 @@
     "hatchdragons:dragon_silver_deepslate_ore",
     "hatchdragons:dragon_gold_deepslate_ore",
     "hatchdragons:dragon_bismuth_deepslate_ore",
+    "hatchdragons:dragon_iron_block",
+    "hatchdragons:dragon_bronze_block",
+    "hatchdragons:dragon_silver_block",
+    "hatchdragons:dragon_gold_block",
     "hatchdragons:dragon_bismuth_block"
   ]
 }

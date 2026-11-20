@@ -4,6 +4,8 @@
     "hatchdragons:dragon_iron_ore",
     "hatchdragons:dragon_bronze_ore",
     "hatchdragons:dragon_iron_deepslate_ore",
-    "hatchdragons:dragon_bronze_deepslate_ore"
+    "hatchdragons:dragon_bronze_deepslate_ore",
+    "hatchdragons:dragon_iron_block",
+    "hatchdragons:dragon_bronze_block"
   ]
 }

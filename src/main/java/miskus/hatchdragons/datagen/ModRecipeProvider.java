@@ -46,6 +46,58 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerBlasting(exporter, DRAGON_BISMUTH_SMELTABLES, RecipeCategory.MISC, ModItems.DRAGON_BISMUTH, 1.f, 150, "dragon_bismuth");
 
 
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_IRON_BLOCK)
+                .pattern("BBB")
+                .pattern("BBB")
+                .pattern("BBB")
+                .input('B', ModItems.DRAGON_IRON)
+                .criterion(hasItem(ModItems.DRAGON_IRON), conditionsFromItem(ModItems.DRAGON_IRON))
+                .offerTo(exporter);
+
+        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_IRON, 9)
+                .input(ModBlocks.DRAGON_IRON_BLOCK)
+                .criterion(hasItem(ModBlocks.DRAGON_IRON_BLOCK), conditionsFromItem(ModBlocks.DRAGON_IRON_BLOCK))
+                .offerTo(exporter);
+
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_BRONZE_BLOCK)
+                .pattern("BBB")
+                .pattern("BBB")
+                .pattern("BBB")
+                .input('B', ModItems.DRAGON_BRONZE)
+                .criterion(hasItem(ModItems.DRAGON_BRONZE), conditionsFromItem(ModItems.DRAGON_BRONZE))
+                .offerTo(exporter);
+
+        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_BRONZE, 9)
+                .input(ModBlocks.DRAGON_BRONZE_BLOCK)
+                .criterion(hasItem(ModBlocks.DRAGON_BRONZE_BLOCK), conditionsFromItem(ModBlocks.DRAGON_BRONZE_BLOCK))
+                .offerTo(exporter);
+
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_SILVER_BLOCK)
+                .pattern("BBB")
+                .pattern("BBB")
+                .pattern("BBB")
+                .input('B', ModItems.DRAGON_SILVER)
+                .criterion(hasItem(ModItems.DRAGON_SILVER), conditionsFromItem(ModItems.DRAGON_SILVER))
+                .offerTo(exporter);
+
+        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_SILVER, 9)
+                .input(ModBlocks.DRAGON_SILVER_BLOCK)
+                .criterion(hasItem(ModBlocks.DRAGON_SILVER_BLOCK), conditionsFromItem(ModBlocks.DRAGON_SILVER_BLOCK))
+                .offerTo(exporter);
+
+        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_GOLD_BLOCK)
+                .pattern("BBB")
+                .pattern("BBB")
+                .pattern("BBB")
+                .input('B', ModItems.DRAGON_GOLD)
+                .criterion(hasItem(ModItems.DRAGON_GOLD), conditionsFromItem(ModItems.DRAGON_GOLD))
+                .offerTo(exporter);
+
+        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_GOLD, 9)
+                .input(ModBlocks.DRAGON_GOLD_BLOCK)
+                .criterion(hasItem(ModBlocks.DRAGON_GOLD_BLOCK), conditionsFromItem(ModBlocks.DRAGON_GOLD_BLOCK))
+                .offerTo(exporter);
+
         ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_BISMUTH_BLOCK)
                 .pattern("BBB")
                 .pattern("BBB")

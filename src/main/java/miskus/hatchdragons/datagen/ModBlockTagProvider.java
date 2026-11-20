@@ -27,6 +27,10 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.DRAGON_SILVER_DEEPSLATE_ORE)
                 .add(ModBlocks.DRAGON_GOLD_DEEPSLATE_ORE)
                 .add(ModBlocks.DRAGON_BISMUTH_DEEPSLATE_ORE)
+                .add(ModBlocks.DRAGON_IRON_BLOCK)
+                .add(ModBlocks.DRAGON_BRONZE_BLOCK)
+                .add(ModBlocks.DRAGON_SILVER_BLOCK)
+                .add(ModBlocks.DRAGON_GOLD_BLOCK)
                 .add(ModBlocks.DRAGON_BISMUTH_BLOCK);
 
         getOrCreateTagBuilder(BlockTags.NEEDS_STONE_TOOL)
@@ -34,13 +38,17 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.DRAGON_IRON_ORE)
                 .add(ModBlocks.DRAGON_BRONZE_ORE)
                 .add(ModBlocks.DRAGON_IRON_DEEPSLATE_ORE)
-                .add(ModBlocks.DRAGON_BRONZE_DEEPSLATE_ORE);
+                .add(ModBlocks.DRAGON_BRONZE_DEEPSLATE_ORE)
+                .add(ModBlocks.DRAGON_IRON_BLOCK)
+                .add(ModBlocks.DRAGON_BRONZE_BLOCK);
 
         getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.DRAGON_SILVER_ORE)
                 .add(ModBlocks.DRAGON_GOLD_ORE)
                 .add(ModBlocks.DRAGON_SILVER_DEEPSLATE_ORE)
-                .add(ModBlocks.DRAGON_GOLD_DEEPSLATE_ORE);
+                .add(ModBlocks.DRAGON_GOLD_DEEPSLATE_ORE)
+                .add(ModBlocks.DRAGON_SILVER_BLOCK)
+                .add(ModBlocks.DRAGON_GOLD_BLOCK);
 
         getOrCreateTagBuilder(BlockTags.NEEDS_DIAMOND_TOOL)
                 .add(ModBlocks.DRAGON_BISMUTH_ORE)

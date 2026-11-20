@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dragon_bronze": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hatchdragons:dragon_bronze"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "hatchdragons:dragon_bronze_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dragon_bronze"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hatchdragons:dragon_bronze_block"
+    ]
+  }
+}
