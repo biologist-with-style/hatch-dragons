@@ -7,6 +7,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 import net.minecraft.data.client.BlockStateModelGenerator;
 import net.minecraft.data.client.ItemModelGenerator;
 import net.minecraft.data.client.Models;
+import miskus.hatchdragons.block.custom.DragonFruitTreeBlock;
 
 public class ModModelProvider extends FabricModelProvider {
     public ModModelProvider(FabricDataOutput output) {
@@ -47,6 +48,14 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_SILVER_BLOCK);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_GOLD_BLOCK);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_BISMUTH_BLOCK);
+
+
+        blockStateModelGenerator.registerTintableCrossBlockStateWithStages(
+                ModBlocks.DRAGON_FRUIT_TREE_BLOCK,
+                BlockStateModelGenerator.TintType.NOT_TINTED,
+                DragonFruitTreeBlock.AGE,
+                0, 1, 2, 3
+        );
     }
 
     @Override
@@ -55,6 +64,8 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.COMMON_SCALE, Models.GENERATED);
         itemModelGenerator.register(ModItems.RADIANT_SCALE, Models.GENERATED);
         itemModelGenerator.register(ModItems.DRAGON_FRUIT, Models.GENERATED);
+        itemModelGenerator.register(ModItems.DRAGON_FRUIT_SEEDS, Models.GENERATED);
+        itemModelGenerator.register(ModItems.DRAGON_WORLD_MUSIC_DISC, Models.GENERATED);
 
         itemModelGenerator.register(ModItems.DRAGON_IRON, Models.GENERATED);
         itemModelGenerator.register(ModItems.DRAGON_BRONZE, Models.GENERATED);

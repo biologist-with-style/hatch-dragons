@@ -46,6 +46,12 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerSmelting(exporter, DRAGON_BISMUTH_SMELTABLES, RecipeCategory.MISC, ModItems.DRAGON_BISMUTH, 1.f, 275, "dragon_bismuth");
         offerBlasting(exporter, DRAGON_BISMUTH_SMELTABLES, RecipeCategory.MISC, ModItems.DRAGON_BISMUTH, 1.f, 150, "dragon_bismuth");
 
+        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_FRUIT_SEEDS, 2)
+                        .input(ModItems.DRAGON_FRUIT)
+                                .criterion(hasItem(ModItems.DRAGON_FRUIT), conditionsFromItem(ModItems.DRAGON_FRUIT))
+                                        .offerTo(exporter);
+
+
         offerStorageBlockRecipe(exporter, ModItems.DRAGON_IRON, ModBlocks.DRAGON_IRON_BLOCK);
         offerStorageBlockRecipe(exporter, ModItems.DRAGON_BRONZE, ModBlocks.DRAGON_BRONZE_BLOCK);
         offerStorageBlockRecipe(exporter, ModItems.DRAGON_SILVER, ModBlocks.DRAGON_SILVER_BLOCK);

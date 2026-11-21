@@ -1,11 +1,10 @@
 package miskus.hatchdragons.block;
 
 import miskus.hatchdragons.HatchDragons;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import miskus.hatchdragons.block.custom.DragonFruitTreeBlock;
 import net.minecraft.block.*;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
-import net.minecraft.item.ItemGroups;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.sound.BlockSoundGroup;
@@ -86,6 +85,18 @@ public class ModBlocks {
     public static final Block DRAGON_BISMUTH_BLOCK = registerBlock("dragon_bismuth_block",
             new Block(AbstractBlock.Settings.create().strength(8f)
                     .requiresTool().sounds(BlockSoundGroup.AMETHYST_BLOCK)));
+
+    public static final Block DRAGON_FRUIT_TREE_BLOCK =
+            registerBlock(
+                    "dragon_fruit_tree_block",
+                    new DragonFruitTreeBlock(
+                            AbstractBlock.Settings.create()
+                                    .noCollision()
+                                    .ticksRandomly()
+                                    .breakInstantly()
+                                    .nonOpaque()
+                    )
+            );
 
     private static Block registerBlock(String name, Block block){
         registerBlockItem(name, block);

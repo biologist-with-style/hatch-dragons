@@ -29,6 +29,7 @@
   "block.hatchdragons.dragon_silver_block": "Dragon Silver Block",
   "block.hatchdragons.dragon_gold_block": "Dragon Gold Block",
   "block.hatchdragons.dragon_bismuth_block": "Dragon Bismuth Block",
+  "block.hatchdragons.dragon_fruit_tree_block": "Dragon Fruit Tree",
 
   "item.hatchdragons.common_scale": "Common Scale",
   "item.hatchdragons.dragon_bismuth": "Dragon Bismuth",
@@ -38,6 +39,10 @@
   "item.hatchdragons.dragon_silver": "Dragon Silver",
   "item.hatchdragons.radiant_scale": "Radiant Scale",
   "item.hatchdragons.dragon_fruit": "Dragon Fruit",
+  "item.hatchdragons.dragon_fruit_seeds": "Dragon Fruit Seeds",
+  "item.hatchdragons.dragon_world_music_disc": "Music Disc",
+  "item.hatchdragons.dragon_world_music_disc.desc": "Dragon World",
+
 
   "item.hatchdragons.common_scale_sword": "Common Scale Sword",
   "item.hatchdragons.common_scale_pickaxe": "Common Scale Pickaxe",

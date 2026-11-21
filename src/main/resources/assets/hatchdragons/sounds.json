@@ -1,0 +1,10 @@
+{
+  "dragon_world_music_disc": {
+    "sounds": [
+      {
+        "name": "hatchdragons:dragon_world_music_disc",
+        "stream": true
+      }
+    ]
+  }
+}

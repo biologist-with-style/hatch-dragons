@@ -43,6 +43,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.ANCIENT_STONE_WALL);
                         entries.add(ModBlocks.ANCIENT_STONE_PRESSURE_PLATE);
                         entries.add(ModBlocks.ANCIENT_STONE_BUTTON);
+                        entries.add(ModBlocks.DRAGON_FRUIT_TREE_BLOCK);
 
                       }).build());
 
@@ -59,6 +60,8 @@ public class ModItemGroups {
                         entries.add(ModItems.DRAGON_GOLD);
                         entries.add(ModItems.DRAGON_BISMUTH);
                         entries.add(ModItems.DRAGON_FRUIT);
+                        entries.add(ModItems.DRAGON_FRUIT_SEEDS);
+                        entries.add(ModItems.DRAGON_WORLD_MUSIC_DISC);
 
                     }).build());
 

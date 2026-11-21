@@ -4,6 +4,7 @@ import miskus.hatchdragons.block.ModBlocks;
 import miskus.hatchdragons.component.ModDataComponentTypes;
 import miskus.hatchdragons.item.ModItemGroups;
 import miskus.hatchdragons.item.ModItems;
+import miskus.hatchdragons.sound.ModSounds;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.util.Identifier;
@@ -21,6 +22,7 @@ public class HatchDragons implements ModInitializer {
 
         ModItems.registerModItems();
         ModBlocks.registerModBlocks();
+        ModSounds.registerSounds();
 
         ModDataComponentTypes.registerDataComponentTypes();
 	}

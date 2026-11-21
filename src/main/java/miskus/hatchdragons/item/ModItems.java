@@ -1,6 +1,9 @@
 package miskus.hatchdragons.item;
 
 import miskus.hatchdragons.HatchDragons;
+import miskus.hatchdragons.block.ModBlocks;
+import miskus.hatchdragons.item.custom.DragonFruitSeedsItem;
+import miskus.hatchdragons.sound.ModSounds;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
@@ -17,6 +20,10 @@ public class ModItems {
     public static final Item DRAGON_BISMUTH = registerItem("dragon_bismuth", new Item(new Item.Settings()));
 
     public static final Item DRAGON_FRUIT = registerItem("dragon_fruit", new Item(new Item.Settings().food(ModFoodComponents.DRAGON_FRUIT)));
+    public static final Item DRAGON_FRUIT_SEEDS =
+            registerItem("dragon_fruit_seeds",
+                    new DragonFruitSeedsItem(
+                            new Item.Settings()));
 
     public static final Item COMMON_SCALE_SWORD = registerItem("common_scale_sword",
             new SwordItem(ModToolMaterials.COMMON_SCALE, new Item.Settings()
@@ -130,6 +137,8 @@ public class ModItems {
             new HoeItem(ModToolMaterials.DRAGON_BISMUTH, new Item.Settings()
                     .attributeModifiers(HoeItem.createAttributeModifiers(ModToolMaterials.DRAGON_BISMUTH,0, -3f))));
 
+    public static final Item DRAGON_WORLD_MUSIC_DISC = registerItem("dragon_world_music_disc",
+            new Item(new Item.Settings().jukeboxPlayable(ModSounds.DRAGON_WORLD_MUSIC_DISC_KEY).maxCount(1)));
 
 
     private static Item registerItem(String name, Item item) {

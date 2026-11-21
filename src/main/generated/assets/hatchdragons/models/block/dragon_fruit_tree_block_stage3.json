@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "hatchdragons:block/dragon_fruit_tree_block_stage3"
+  }
+}
