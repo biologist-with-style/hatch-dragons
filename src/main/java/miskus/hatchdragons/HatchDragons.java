@@ -1,6 +1,7 @@
 package miskus.hatchdragons;
 
 import miskus.hatchdragons.block.ModBlocks;
+import miskus.hatchdragons.component.ModDataComponentTypes;
 import miskus.hatchdragons.item.ModItemGroups;
 import miskus.hatchdragons.item.ModItems;
 import net.fabricmc.api.ModInitializer;
@@ -20,6 +21,8 @@ public class HatchDragons implements ModInitializer {
 
         ModItems.registerModItems();
         ModBlocks.registerModBlocks();
+
+        ModDataComponentTypes.registerDataComponentTypes();
 	}
 
 	public static Identifier id(String path) {

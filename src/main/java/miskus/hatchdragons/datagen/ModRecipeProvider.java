@@ -8,6 +8,7 @@ import net.minecraft.data.server.recipe.RecipeExporter;
 import net.minecraft.data.server.recipe.ShapedRecipeJsonBuilder;
 import net.minecraft.data.server.recipe.ShapelessRecipeJsonBuilder;
 import net.minecraft.item.ItemConvertible;
+import net.minecraft.item.Items;
 import net.minecraft.recipe.ShapedRecipe;
 import net.minecraft.recipe.ShapelessRecipe;
 import net.minecraft.recipe.book.RecipeCategory;
@@ -45,70 +46,148 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerSmelting(exporter, DRAGON_BISMUTH_SMELTABLES, RecipeCategory.MISC, ModItems.DRAGON_BISMUTH, 1.f, 275, "dragon_bismuth");
         offerBlasting(exporter, DRAGON_BISMUTH_SMELTABLES, RecipeCategory.MISC, ModItems.DRAGON_BISMUTH, 1.f, 150, "dragon_bismuth");
 
+        offerStorageBlockRecipe(exporter, ModItems.DRAGON_IRON, ModBlocks.DRAGON_IRON_BLOCK);
+        offerStorageBlockRecipe(exporter, ModItems.DRAGON_BRONZE, ModBlocks.DRAGON_BRONZE_BLOCK);
+        offerStorageBlockRecipe(exporter, ModItems.DRAGON_SILVER, ModBlocks.DRAGON_SILVER_BLOCK);
+        offerStorageBlockRecipe(exporter, ModItems.DRAGON_GOLD, ModBlocks.DRAGON_GOLD_BLOCK);
+        offerStorageBlockRecipe(exporter, ModItems.DRAGON_BISMUTH, ModBlocks.DRAGON_BISMUTH_BLOCK);
 
-        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_IRON_BLOCK)
-                .pattern("BBB")
-                .pattern("BBB")
-                .pattern("BBB")
-                .input('B', ModItems.DRAGON_IRON)
-                .criterion(hasItem(ModItems.DRAGON_IRON), conditionsFromItem(ModItems.DRAGON_IRON))
-                .offerTo(exporter);
+        offerSwordRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_SWORD);
+        offerSwordRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_SWORD);
+        offerSwordRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_SWORD);
+        offerSwordRecipe(exporter, ModItems.DRAGON_BRONZE, ModItems.DRAGON_BRONZE_SWORD);
+        offerSwordRecipe(exporter, ModItems.DRAGON_SILVER, ModItems.DRAGON_SILVER_SWORD);
+        offerSwordRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_SWORD);
+        offerSwordRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_SWORD);
 
-        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_IRON, 9)
-                .input(ModBlocks.DRAGON_IRON_BLOCK)
-                .criterion(hasItem(ModBlocks.DRAGON_IRON_BLOCK), conditionsFromItem(ModBlocks.DRAGON_IRON_BLOCK))
-                .offerTo(exporter);
+        offerPickaxeRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_PICKAXE);
+        offerPickaxeRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_PICKAXE);
+        offerPickaxeRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_PICKAXE);
+        offerPickaxeRecipe(exporter, ModItems.DRAGON_BRONZE, ModItems.DRAGON_BRONZE_PICKAXE);
+        offerPickaxeRecipe(exporter, ModItems.DRAGON_SILVER, ModItems.DRAGON_SILVER_PICKAXE);
+        offerPickaxeRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_PICKAXE);
+        offerPickaxeRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_PICKAXE);
 
-        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_BRONZE_BLOCK)
-                .pattern("BBB")
-                .pattern("BBB")
-                .pattern("BBB")
-                .input('B', ModItems.DRAGON_BRONZE)
-                .criterion(hasItem(ModItems.DRAGON_BRONZE), conditionsFromItem(ModItems.DRAGON_BRONZE))
-                .offerTo(exporter);
+        offerShovelRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_SHOVEL);
+        offerShovelRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_SHOVEL);
+        offerShovelRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_SHOVEL);
+        offerShovelRecipe(exporter, ModItems.DRAGON_BRONZE, ModItems.DRAGON_BRONZE_SHOVEL);
+        offerShovelRecipe(exporter, ModItems.DRAGON_SILVER, ModItems.DRAGON_SILVER_SHOVEL);
+        offerShovelRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_SHOVEL);
+        offerShovelRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_SHOVEL);
 
-        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_BRONZE, 9)
-                .input(ModBlocks.DRAGON_BRONZE_BLOCK)
-                .criterion(hasItem(ModBlocks.DRAGON_BRONZE_BLOCK), conditionsFromItem(ModBlocks.DRAGON_BRONZE_BLOCK))
-                .offerTo(exporter);
+        offerAxeRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_AXE);
+        offerAxeRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_AXE);
+        offerAxeRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_AXE);
+        offerAxeRecipe(exporter, ModItems.DRAGON_BRONZE, ModItems.DRAGON_BRONZE_AXE);
+        offerAxeRecipe(exporter, ModItems.DRAGON_SILVER, ModItems.DRAGON_SILVER_AXE);
+        offerAxeRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_AXE);
+        offerAxeRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_AXE);
 
-        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_SILVER_BLOCK)
-                .pattern("BBB")
-                .pattern("BBB")
-                .pattern("BBB")
-                .input('B', ModItems.DRAGON_SILVER)
-                .criterion(hasItem(ModItems.DRAGON_SILVER), conditionsFromItem(ModItems.DRAGON_SILVER))
-                .offerTo(exporter);
+        offerHoeRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_HOE);
+        offerHoeRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_HOE);
+        offerHoeRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_HOE);
+        offerHoeRecipe(exporter, ModItems.DRAGON_BRONZE, ModItems.DRAGON_BRONZE_HOE);
+        offerHoeRecipe(exporter, ModItems.DRAGON_SILVER, ModItems.DRAGON_SILVER_HOE);
+        offerHoeRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_HOE);
+        offerHoeRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_HOE);
 
-        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_SILVER, 9)
-                .input(ModBlocks.DRAGON_SILVER_BLOCK)
-                .criterion(hasItem(ModBlocks.DRAGON_SILVER_BLOCK), conditionsFromItem(ModBlocks.DRAGON_SILVER_BLOCK))
-                .offerTo(exporter);
 
-        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_GOLD_BLOCK)
-                .pattern("BBB")
-                .pattern("BBB")
-                .pattern("BBB")
-                .input('B', ModItems.DRAGON_GOLD)
-                .criterion(hasItem(ModItems.DRAGON_GOLD), conditionsFromItem(ModItems.DRAGON_GOLD))
-                .offerTo(exporter);
 
-        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_GOLD, 9)
-                .input(ModBlocks.DRAGON_GOLD_BLOCK)
-                .criterion(hasItem(ModBlocks.DRAGON_GOLD_BLOCK), conditionsFromItem(ModBlocks.DRAGON_GOLD_BLOCK))
-                .offerTo(exporter);
 
-        ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, ModBlocks.DRAGON_BISMUTH_BLOCK)
-                .pattern("BBB")
-                .pattern("BBB")
-                .pattern("BBB")
-                .input('B', ModItems.DRAGON_BISMUTH)
-                .criterion(hasItem(ModItems.DRAGON_BISMUTH), conditionsFromItem(ModItems.DRAGON_BISMUTH))
-                .offerTo(exporter);
+    }
 
-        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_BISMUTH, 9)
-                .input(ModBlocks.DRAGON_BISMUTH_BLOCK)
-                .criterion(hasItem(ModBlocks.DRAGON_BISMUTH_BLOCK), conditionsFromItem(ModBlocks.DRAGON_BISMUTH_BLOCK))
+    private void offerStorageBlockRecipe(
+            RecipeExporter exporter,
+            ItemConvertible material,
+            ItemConvertible block){
+
+                ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, block)
+                        .pattern("MMM")
+                        .pattern("MMM")
+                        .pattern("MMM")
+                        .input('M', material)
+                        .criterion(hasItem(material),conditionsFromItem(material))
+                        .offerTo(exporter);
+                ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, material, 9)
+                        .input(block)
+                        .criterion(hasItem(block),conditionsFromItem(block))
+                        .offerTo(exporter);
+    }
+
+    private void offerSwordRecipe(
+            RecipeExporter exporter,
+            ItemConvertible material,
+            ItemConvertible result){
+
+        ShapedRecipeJsonBuilder.create(RecipeCategory.COMBAT, result)
+                .pattern("M")
+                .pattern("M")
+                .pattern("S")
+                .input('M', material)
+                .input('S', Items.STICK)
+                .criterion(hasItem(material), conditionsFromItem(material))
                 .offerTo(exporter);
     }
+
+    private void offerPickaxeRecipe(
+            RecipeExporter exporter,
+            ItemConvertible material,
+            ItemConvertible result){
+
+        ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, result)
+                .pattern("MMM")
+                .pattern(" S ")
+                .pattern(" S ")
+                .input('M', material)
+                .input('S', Items.STICK)
+                .criterion(hasItem(material), conditionsFromItem(material))
+                .offerTo(exporter);
+    }
+
+    private void offerShovelRecipe(
+            RecipeExporter exporter,
+            ItemConvertible material,
+            ItemConvertible result){
+
+        ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, result)
+                .pattern("M")
+                .pattern("S")
+                .pattern("S")
+                .input('M', material)
+                .input('S', Items.STICK)
+                .criterion(hasItem(material), conditionsFromItem(material))
+                .offerTo(exporter);
+    }
+
+    private void offerAxeRecipe(
+            RecipeExporter exporter,
+            ItemConvertible material,
+            ItemConvertible result){
+
+        ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, result)
+                .pattern("MM")
+                .pattern("MS")
+                .pattern(" S")
+                .input('M', material)
+                .input('S', Items.STICK)
+                .criterion(hasItem(material), conditionsFromItem(material))
+                .offerTo(exporter);
+    }
+
+    private void offerHoeRecipe(
+            RecipeExporter exporter,
+            ItemConvertible material,
+            ItemConvertible result){
+
+        ShapedRecipeJsonBuilder.create(RecipeCategory.TOOLS, result)
+                .pattern("MM")
+                .pattern(" S")
+                .pattern(" S")
+                .input('M', material)
+                .input('S', Items.STICK)
+                .criterion(hasItem(material), conditionsFromItem(material))
+                .offerTo(exporter);
+    }
+
 }

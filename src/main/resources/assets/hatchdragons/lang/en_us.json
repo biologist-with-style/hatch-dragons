@@ -1,5 +1,7 @@
 {
-  "itemgroup.hatchdragons.hatch_dragons_items": "Hatch Dragons",
+  "itemgroup.hatchdragons.hatch_dragons_blocks": "Hatch Dragons Blocks",
+  "itemgroup.hatchdragons.hatch_dragons_items": "Hatch Dragons Items",
+  "itemgroup.hatchdragons.hatch_dragons_tools": "Hatch Dragons Tools",
 
   "block.hatchdragons.ancient_stone": "Ancient Stone",
   "block.hatchdragons.polished_ancient_stone": "Polished Ancient Stone",
@@ -35,5 +37,47 @@
   "item.hatchdragons.dragon_iron": "Dragon Iron",
   "item.hatchdragons.dragon_silver": "Dragon Silver",
   "item.hatchdragons.radiant_scale": "Radiant Scale",
-  "item.hatchdragons.dragon_fruit": "Dragon Fruit"
+  "item.hatchdragons.dragon_fruit": "Dragon Fruit",
+
+  "item.hatchdragons.common_scale_sword": "Common Scale Sword",
+  "item.hatchdragons.common_scale_pickaxe": "Common Scale Pickaxe",
+  "item.hatchdragons.common_scale_shovel": "Common Scale Shovel",
+  "item.hatchdragons.common_scale_axe": "Common Scale Axe",
+  "item.hatchdragons.common_scale_hoe": "Common Scale Hoe",
+
+  "item.hatchdragons.radiant_scale_sword": "Radiant Scale Sword",
+  "item.hatchdragons.radiant_scale_pickaxe": "Radiant Scale Pickaxe",
+  "item.hatchdragons.radiant_scale_shovel": "Radiant Scale Shovel",
+  "item.hatchdragons.radiant_scale_axe": "Radiant Scale Axe",
+  "item.hatchdragons.radiant_scale_hoe": "Radiant Scale Hoe",
+
+  "item.hatchdragons.dragon_iron_sword": "Dragon Iron Sword",
+  "item.hatchdragons.dragon_iron_pickaxe": "Dragon Iron Pickaxe",
+  "item.hatchdragons.dragon_iron_shovel": "Dragon Iron Shovel",
+  "item.hatchdragons.dragon_iron_axe": "Dragon Iron Axe",
+  "item.hatchdragons.dragon_iron_hoe": "Dragon Iron Hoe",
+
+  "item.hatchdragons.dragon_bronze_sword": "Dragon Bronze Sword",
+  "item.hatchdragons.dragon_bronze_pickaxe": "Dragon Bronze Pickaxe",
+  "item.hatchdragons.dragon_bronze_shovel": "Dragon Bronze Shovel",
+  "item.hatchdragons.dragon_bronze_axe": "Dragon Bronze Axe",
+  "item.hatchdragons.dragon_bronze_hoe": "Dragon Bronze Hoe",
+
+  "item.hatchdragons.dragon_silver_sword": "Dragon Silver Sword",
+  "item.hatchdragons.dragon_silver_pickaxe": "Dragon Silver Pickaxe",
+  "item.hatchdragons.dragon_silver_shovel": "Dragon Silver Shovel",
+  "item.hatchdragons.dragon_silver_axe": "Dragon Silver Axe",
+  "item.hatchdragons.dragon_silver_hoe": "Dragon Silver Hoe",
+
+  "item.hatchdragons.dragon_gold_sword": "Dragon Gold Sword",
+  "item.hatchdragons.dragon_gold_pickaxe": "Dragon Gold Pickaxe",
+  "item.hatchdragons.dragon_gold_shovel": "Dragon Gold Shovel",
+  "item.hatchdragons.dragon_gold_axe": "Dragon Gold Axe",
+  "item.hatchdragons.dragon_gold_hoe": "Dragon Gold Hoe",
+
+  "item.hatchdragons.dragon_bismuth_sword": "Dragon Bismuth Sword",
+  "item.hatchdragons.dragon_bismuth_pickaxe": "Dragon Bismuth Pickaxe",
+  "item.hatchdragons.dragon_bismuth_shovel": "Dragon Bismuth Shovel",
+  "item.hatchdragons.dragon_bismuth_axe": "Dragon Bismuth Axe",
+  "item.hatchdragons.dragon_bismuth_hoe": "Dragon Bismuth Hoe"
 }

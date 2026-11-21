@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "hatchdragons:item/radiant_scale_shovel"
+  }
+}

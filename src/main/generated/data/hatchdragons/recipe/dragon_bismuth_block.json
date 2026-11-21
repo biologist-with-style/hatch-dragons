@@ -2,14 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": {
+    "M": {
       "item": "hatchdragons:dragon_bismuth"
     }
   },
   "pattern": [
-    "BBB",
-    "BBB",
-    "BBB"
+    "MMM",
+    "MMM",
+    "MMM"
   ],
   "result": {
     "count": 1,

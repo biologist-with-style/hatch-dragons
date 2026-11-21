@@ -61,5 +61,46 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.DRAGON_SILVER, Models.GENERATED);
         itemModelGenerator.register(ModItems.DRAGON_GOLD, Models.GENERATED);
         itemModelGenerator.register(ModItems.DRAGON_BISMUTH, Models.GENERATED);
+
+        itemModelGenerator.register(ModItems.COMMON_SCALE_SWORD, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.RADIANT_SCALE_SWORD, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_IRON_SWORD, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BRONZE_SWORD, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_SILVER_SWORD, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_GOLD_SWORD, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BISMUTH_SWORD, Models.HANDHELD);
+
+        itemModelGenerator.register(ModItems.COMMON_SCALE_PICKAXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.RADIANT_SCALE_PICKAXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_IRON_PICKAXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BRONZE_PICKAXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_SILVER_PICKAXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_GOLD_PICKAXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BISMUTH_PICKAXE, Models.HANDHELD);
+
+        itemModelGenerator.register(ModItems.COMMON_SCALE_SHOVEL, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.RADIANT_SCALE_SHOVEL, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_IRON_SHOVEL, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BRONZE_SHOVEL, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_SILVER_SHOVEL, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_GOLD_SHOVEL, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BISMUTH_SHOVEL, Models.HANDHELD);
+
+        itemModelGenerator.register(ModItems.COMMON_SCALE_AXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.RADIANT_SCALE_AXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_IRON_AXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BRONZE_AXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_SILVER_AXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_GOLD_AXE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BISMUTH_AXE, Models.HANDHELD);
+
+        itemModelGenerator.register(ModItems.COMMON_SCALE_HOE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.RADIANT_SCALE_HOE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_IRON_HOE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BRONZE_HOE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_SILVER_HOE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_GOLD_HOE, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.DRAGON_BISMUTH_HOE, Models.HANDHELD);
+
     }
 }

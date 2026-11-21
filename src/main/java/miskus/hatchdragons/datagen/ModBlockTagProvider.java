@@ -1,6 +1,7 @@
 package miskus.hatchdragons.datagen;
 
 import miskus.hatchdragons.block.ModBlocks;
+import miskus.hatchdragons.util.ModTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import net.minecraft.registry.RegistryWrapper;
@@ -63,5 +64,20 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
         getOrCreateTagBuilder(BlockTags.WALLS)
                 .add(ModBlocks.ANCIENT_STONE_WALL);
+
+        getOrCreateTagBuilder(ModTags.Blocks.NEEDS_DRAGON_IRON_TOOL)
+                .addTag(BlockTags.NEEDS_IRON_TOOL);
+        getOrCreateTagBuilder(ModTags.Blocks.NEEDS_DRAGON_BRONZE_TOOL)
+                .addTag(BlockTags.NEEDS_IRON_TOOL);
+        getOrCreateTagBuilder(ModTags.Blocks.NEEDS_COMMON_SCALE_TOOL)
+                .addTag(BlockTags.NEEDS_IRON_TOOL);
+        getOrCreateTagBuilder(ModTags.Blocks.NEEDS_RADIANT_SCALE_TOOL)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
+        getOrCreateTagBuilder(ModTags.Blocks.NEEDS_DRAGON_SILVER_TOOL)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
+        getOrCreateTagBuilder(ModTags.Blocks.NEEDS_DRAGON_GOLD_TOOL)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
+        getOrCreateTagBuilder(ModTags.Blocks.NEEDS_DRAGON_BISMUTH_TOOL)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
     }
 }
