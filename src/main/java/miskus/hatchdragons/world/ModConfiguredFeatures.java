@@ -2,18 +2,21 @@ package miskus.hatchdragons.world;
 
 import miskus.hatchdragons.HatchDragons;
 import miskus.hatchdragons.block.ModBlocks;
+import miskus.hatchdragons.block.custom.DragonFruitTreeBlock;
+import net.minecraft.block.BlockState;
 import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.structure.rule.RuleTest;
 import net.minecraft.structure.rule.TagMatchRuleTest;
-import net.minecraft.world.gen.feature.OreFeatureConfig;
+import net.minecraft.util.collection.DataPool;
+import net.minecraft.world.gen.feature.*;
+
 import java.util.List;
 import net.minecraft.registry.Registerable;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.util.Identifier;
-import net.minecraft.world.gen.feature.ConfiguredFeature;
-import net.minecraft.world.gen.feature.Feature;
-import net.minecraft.world.gen.feature.FeatureConfig;
+import net.minecraft.world.gen.stateprovider.BlockStateProvider;
+import net.minecraft.world.gen.stateprovider.WeightedBlockStateProvider;
 
 public class ModConfiguredFeatures {
 
@@ -22,6 +25,8 @@ public class ModConfiguredFeatures {
     public static final RegistryKey<ConfiguredFeature<?, ?>> DRAGON_SILVER_ORE_KEY = registerKey("dragon_silver_ore");
     public static final RegistryKey<ConfiguredFeature<?, ?>> DRAGON_GOLD_ORE_KEY = registerKey("dragon_gold_ore");
     public static final RegistryKey<ConfiguredFeature<?, ?>> DRAGON_BISMUTH_ORE_KEY = registerKey("dragon_bismuth_ore");
+    public static final RegistryKey<ConfiguredFeature<? ,?>> DRAGON_FRUIT_TREE_KEY = registerKey("dragon_fruit_tree");
+
 
     public static void bootstrap(Registerable<ConfiguredFeature<?, ?>> context) {
 
@@ -53,6 +58,14 @@ public class ModConfiguredFeatures {
         register(context, DRAGON_SILVER_ORE_KEY, Feature.ORE, new OreFeatureConfig(overworldDragonSilverOres, 7));
         register(context, DRAGON_GOLD_ORE_KEY, Feature.ORE, new OreFeatureConfig(overworldDragonGoldOres, 6));
         register(context, DRAGON_BISMUTH_ORE_KEY, Feature.ORE, new OreFeatureConfig(overworldDragonBismuthOres, 5));
+        register(context, DRAGON_FRUIT_TREE_KEY, Feature.RANDOM_PATCH,
+                ConfiguredFeatures.createRandomPatchFeatureConfig
+                        (4,PlacedFeatures.createEntry(Feature.SIMPLE_BLOCK,
+                                new SimpleBlockFeatureConfig(new WeightedBlockStateProvider(DataPool.<BlockState>builder()
+                                        .add(ModBlocks.DRAGON_FRUIT_TREE_BLOCK.getDefaultState()
+                                                .with(DragonFruitTreeBlock.AGE, 2),1)
+                                        .add(ModBlocks.DRAGON_FRUIT_TREE_BLOCK.getDefaultState()
+                                                .with(DragonFruitTreeBlock.AGE, 3),1).build())))));
     }
 
     public static RegistryKey<ConfiguredFeature<?, ?>> registerKey(String name) {

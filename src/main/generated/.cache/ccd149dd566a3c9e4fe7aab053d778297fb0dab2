@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-22T04:04:34.3010487	Hatch Dragons/Model Definitions
+// 1.21.1	2026-11-22T06:25:36.745757	Hatch Dragons/Model Definitions
 04487d24fd436d9b9c740f0c38bbe55c8d949ef3 assets\hatchdragons\models\item\polished_ancient_stone.json
 992b6f7e1310bde57a9b41a1cb834edabdcec7c6 assets\hatchdragons\models\item\dragon_bismuth_shovel.json
 6fecf12cbba74bc9b2de23f7ea23d641ad756314 assets\hatchdragons\models\item\common_scale.json
@@ -57,8 +57,8 @@ e9baaba4131842db84ecb3d2286c2af0d445a114 assets\hatchdragons\models\block\dragon
 2b4c3e0429d884f510ff7200e7feb59d65e58c57 assets\hatchdragons\models\block\dragon_gold_ore.json
 5755af93e210c64fe554e6f3ff522442d1f53817 assets\hatchdragons\models\item\dragon_gold.json
 b837a110133cde68b3447832624b98da8bb9fdf8 assets\hatchdragons\models\item\ancient_stone_pressure_plate.json
-32e1d31e7d63e6ad7f49ba3fa302dc306b203873 assets\hatchdragons\models\block\ancient_stone_wall_side.json
 7b0bd93962c9138b0fc15eddd865151e44cff10d assets\hatchdragons\models\item\dragon_bismuth_axe.json
+32e1d31e7d63e6ad7f49ba3fa302dc306b203873 assets\hatchdragons\models\block\ancient_stone_wall_side.json
 09d5e4c1bc7cd573101ba2982e0d343d3048e159 assets\hatchdragons\models\block\ancient_stone_pressure_plate.json
 41a9bf88d52ae9bc0e614ab16e9ba57a69124e79 assets\hatchdragons\blockstates\dragon_gold_ore.json
 b90365e57dd81e938cb1261cc0cd9241dfc86a30 assets\hatchdragons\models\item\dragon_silver_block.json

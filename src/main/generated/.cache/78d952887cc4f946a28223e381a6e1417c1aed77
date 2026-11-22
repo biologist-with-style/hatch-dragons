@@ -1,12 +1,12 @@
-// 1.21.1	2026-11-22T04:04:34.2910551	Hatch Dragons/Tags for minecraft:block
+// 1.21.1	2026-11-22T06:25:36.7157018	Hatch Dragons/Tags for minecraft:block
 a249c46329a41538f49a564e1f14338aaf1be5a0 data\hatchdragons\tags\block\needs_dragon_silver_tool.json
 daa16fbc813427e2e4554e588f8b67cd46a06a92 data\minecraft\tags\block\needs_iron_tool.json
-32b13946c4cd1f944b029659ccce5fcb2adad4ff data\hatchdragons\tags\block\needs_dragon_iron_tool.json
 a249c46329a41538f49a564e1f14338aaf1be5a0 data\hatchdragons\tags\block\needs_dragon_bismuth_tool.json
+32b13946c4cd1f944b029659ccce5fcb2adad4ff data\hatchdragons\tags\block\needs_dragon_iron_tool.json
 da1459aafaa63cad0c8337d7b44e1a5e241c06e4 data\minecraft\tags\block\walls.json
 32b13946c4cd1f944b029659ccce5fcb2adad4ff data\hatchdragons\tags\block\needs_common_scale_tool.json
-a249c46329a41538f49a564e1f14338aaf1be5a0 data\hatchdragons\tags\block\needs_dragon_gold_tool.json
 e8665e461f972b348418cf2b7a1decb58417acbc data\minecraft\tags\block\mineable\pickaxe.json
+a249c46329a41538f49a564e1f14338aaf1be5a0 data\hatchdragons\tags\block\needs_dragon_gold_tool.json
 4351ce4a328e1e25cc05aeb518e22ba9524ed0ee data\minecraft\tags\block\needs_diamond_tool.json
 a249c46329a41538f49a564e1f14338aaf1be5a0 data\hatchdragons\tags\block\needs_radiant_scale_tool.json
 4e0caf4288bad80beaed5b2495426e09e4792cc9 data\minecraft\tags\block\needs_stone_tool.json
