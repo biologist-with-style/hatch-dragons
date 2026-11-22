@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-22T00:20:01.6083215	Hatch Dragons/Model Definitions
+// 1.21.1	2026-11-22T04:04:34.3010487	Hatch Dragons/Model Definitions
 04487d24fd436d9b9c740f0c38bbe55c8d949ef3 assets\hatchdragons\models\item\polished_ancient_stone.json
 992b6f7e1310bde57a9b41a1cb834edabdcec7c6 assets\hatchdragons\models\item\dragon_bismuth_shovel.json
 6fecf12cbba74bc9b2de23f7ea23d641ad756314 assets\hatchdragons\models\item\common_scale.json
@@ -117,8 +117,8 @@ f635d8c722cc4cc2f2f259a63cda2a01971a23fc assets\hatchdragons\models\item\dragon_
 3b4e7523dfe22889222d08fb3aaa6a8824c0bfd5 assets\hatchdragons\models\item\dragon_gold_pickaxe.json
 0cb2f8ff7e01f28ae1c7d1f07a80124f987255e5 assets\hatchdragons\models\block\dragon_bismuth_ore.json
 3c3fcbb90a18e8c91bd553dfd208f9f3f3c1a196 assets\hatchdragons\models\item\dragon_gold_axe.json
-9adb10cfd58037101f183b34e4c63b5def5ce929 assets\hatchdragons\models\block\dragon_gold_deepslate_ore.json
 4839a12d3eca68f346386eb831d232bdba08c9a3 assets\hatchdragons\models\item\dragon_gold_hoe.json
+9adb10cfd58037101f183b34e4c63b5def5ce929 assets\hatchdragons\models\block\dragon_gold_deepslate_ore.json
 8496d2b7bb796c6e20558cc353cf7a184634e09b assets\hatchdragons\models\item\dragon_iron_sword.json
 204de068be482d3091c063e58398aea7c0ced88e assets\hatchdragons\models\item\chiseled_ancient_stone.json
 097c877b21e365fe8057c469c84a583ab3ee43a2 assets\hatchdragons\models\item\ancient_stone.json
