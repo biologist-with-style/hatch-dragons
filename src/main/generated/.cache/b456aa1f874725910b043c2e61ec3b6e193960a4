@@ -1,7 +1,7 @@
-// 1.21.1	2026-11-22T06:25:36.7397595	Hatch Dragons/Tags for minecraft:item
+// 1.21.1	2026-11-27T10:03:54.670505	Hatch Dragons/Tags for minecraft:item
 531464e0436b132108e39bac0c706855bed0807b data\minecraft\tags\item\pickaxes.json
 89589ae02d32eca30e50609c3e71b70c971fb909 data\minecraft\tags\item\hoes.json
 a5f85d12a79c427f2ca63e6faa976f2c433eb382 data\minecraft\tags\item\swords.json
-360e4fc86a2e0268f16860bb10a4d2435bf7f21a data\hatchdragons\tags\item\dragon_ore_items.json
 c1facfbfbe67ffbdf2391413417dddf98e8e6f55 data\minecraft\tags\item\axes.json
+360e4fc86a2e0268f16860bb10a4d2435bf7f21a data\hatchdragons\tags\item\dragon_ore_items.json
 a53c2bbe527ddd6f706b8e2f0b2464ac9c11cd8a data\minecraft\tags\item\shovels.json

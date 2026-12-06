@@ -2,6 +2,7 @@ package miskus.hatchdragons.item;
 
 import miskus.hatchdragons.HatchDragons;
 import miskus.hatchdragons.block.ModBlocks;
+import miskus.hatchdragons.entity.ModEntities;
 import miskus.hatchdragons.item.custom.DragonFruitSeedsItem;
 import miskus.hatchdragons.sound.ModSounds;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
@@ -139,6 +140,21 @@ public class ModItems {
 
     public static final Item DRAGON_WORLD_MUSIC_DISC = registerItem("dragon_world_music_disc",
             new Item(new Item.Settings().jukeboxPlayable(ModSounds.DRAGON_WORLD_MUSIC_DISC_KEY).maxCount(1)));
+
+
+
+
+
+
+
+    public static final Item COMMON_ROCKTAIL_SPAWN_EGG =
+            registerItem("common_rocktail_spawn_egg",
+                    new SpawnEggItem(
+                            ModEntities.COMMON_ROCKTAIL,
+                            0x4E4538,
+                            0xC2B454,
+                            new Item.Settings()
+                    ));
 
 
     private static Item registerItem(String name, Item item) {

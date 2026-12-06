@@ -1,9 +1,9 @@
 {
 	"required": true,
-	"package": "miskus.hatch.dragons.mixin",
+	"package": "miskus.hatchdragons.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+      "ExampleMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

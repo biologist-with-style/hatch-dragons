@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-22T06:25:36.7407608	Hatch Dragons/Block Loot Tables
+// 1.21.1	2026-11-27T10:03:54.6754992	Hatch Dragons/Block Loot Tables
 bea624e1c53db5ddd04db43b77b9fd7dea6d7c24 data\hatchdragons\loot_table\blocks\dragon_iron_deepslate_ore.json
 5785037140897f528bc31fb24abc61fa0b8c995e data\hatchdragons\loot_table\blocks\dragon_silver_block.json
 5a5958e728237a6d6f9a49bbc3001a0900fdd54e data\hatchdragons\loot_table\blocks\polished_ancient_stone.json
@@ -19,8 +19,8 @@ dbcbeb8f6ea637df1c63de17aa36999fbf2b5b8c data\hatchdragons\loot_table\blocks\anc
 be37e1990b1c707e4e5341ebe9cec51c7e5a7285 data\hatchdragons\loot_table\blocks\dragon_bismuth_block.json
 68a92c4851703f637d358ee79733bb7a5ceac6d1 data\hatchdragons\loot_table\blocks\dragon_bismuth_deepslate_ore.json
 1a9799586824c8fd7e9f517ca8570996264dda88 data\hatchdragons\loot_table\blocks\dragon_iron_ore.json
-b18e5a021134beeeaaede0eaf60f773879404d85 data\hatchdragons\loot_table\blocks\ancient_stone_bricks.json
 a4e64bf3c7453ac93b2e1d97125e06788c8ab6d6 data\hatchdragons\loot_table\blocks\dragon_silver_deepslate_ore.json
+b18e5a021134beeeaaede0eaf60f773879404d85 data\hatchdragons\loot_table\blocks\ancient_stone_bricks.json
 10a7d6a4bff9b43fe168fcf1deb5455404e8f395 data\hatchdragons\loot_table\blocks\dragon_bronze_ore.json
 2f9193a4c6762a0d073d8a7f22dd163fe3ca06c6 data\hatchdragons\loot_table\blocks\ancient_stone_stairs.json
 546e1951be912cfd9b3c57893d5b033f033cb95a data\hatchdragons\loot_table\blocks\dragon_bismuth_ore.json

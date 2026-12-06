@@ -16,20 +16,14 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
-
+        //===================================================
+        // Normal block models
+        //===================================================
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ANCIENT_STONE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.POLISHED_ANCIENT_STONE);
         BlockStateModelGenerator.BlockTexturePool ancientStoneBricksPool =
                 blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.ANCIENT_STONE_BRICKS);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHISELED_ANCIENT_STONE);
-
-        ancientStoneBricksPool.stairs(ModBlocks.ANCIENT_STONE_STAIRS);
-        ancientStoneBricksPool.slab(ModBlocks.ANCIENT_STONE_SLAB);
-        ancientStoneBricksPool.wall(ModBlocks.ANCIENT_STONE_WALL);
-        ancientStoneBricksPool.pressurePlate(ModBlocks.ANCIENT_STONE_PRESSURE_PLATE);
-        ancientStoneBricksPool.button(ModBlocks.ANCIENT_STONE_BUTTON);
-
-
 
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_IRON_ORE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_BRONZE_ORE);
@@ -49,7 +43,17 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_GOLD_BLOCK);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DRAGON_BISMUTH_BLOCK);
 
-
+        //===================================================
+        // Non-block models
+        //===================================================
+        ancientStoneBricksPool.stairs(ModBlocks.ANCIENT_STONE_STAIRS);
+        ancientStoneBricksPool.slab(ModBlocks.ANCIENT_STONE_SLAB);
+        ancientStoneBricksPool.wall(ModBlocks.ANCIENT_STONE_WALL);
+        ancientStoneBricksPool.pressurePlate(ModBlocks.ANCIENT_STONE_PRESSURE_PLATE);
+        ancientStoneBricksPool.button(ModBlocks.ANCIENT_STONE_BUTTON);
+        //===================================================
+        // Vegetation "cross" models
+        //===================================================
         blockStateModelGenerator.registerTintableCrossBlockStateWithStages(
                 ModBlocks.DRAGON_FRUIT_TREE_BLOCK,
                 BlockStateModelGenerator.TintType.NOT_TINTED,
@@ -60,7 +64,9 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerator itemModelGenerator) {
-
+        //===================================================
+        // Item models
+        //===================================================
         itemModelGenerator.register(ModItems.COMMON_SCALE, Models.GENERATED);
         itemModelGenerator.register(ModItems.RADIANT_SCALE, Models.GENERATED);
         itemModelGenerator.register(ModItems.DRAGON_FRUIT, Models.GENERATED);

@@ -27,6 +27,9 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
     @Override
     public void generate() {
         RegistryWrapper.Impl<Enchantment> impl = this.registryLookup.getWrapperOrThrow(RegistryKeys.ENCHANTMENT);
+        //===================================================
+        // Normal blocks that drop themselves
+        //===================================================
         addDrop(ModBlocks.ANCIENT_STONE);
         addDrop(ModBlocks.POLISHED_ANCIENT_STONE);
         addDrop(ModBlocks.ANCIENT_STONE_BRICKS);
@@ -45,7 +48,9 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.DRAGON_BISMUTH_BLOCK);
         addDrop(ModBlocks.DRAGON_FRUIT_TREE_BLOCK,
                 drops(ModBlocks.DRAGON_FRUIT_TREE_BLOCK, ModItems.DRAGON_FRUIT));
-
+        //===================================================
+        // Ore Drops
+        //===================================================
         addDrop(ModBlocks.DRAGON_IRON_ORE, oreDrops(ModBlocks.DRAGON_IRON_ORE, ModItems.DRAGON_IRON));
         addDrop(ModBlocks.DRAGON_BRONZE_ORE, oreDrops(ModBlocks.DRAGON_BRONZE_ORE, ModItems.DRAGON_BRONZE));
         addDrop(ModBlocks.DRAGON_SILVER_ORE, oreDrops(ModBlocks.DRAGON_SILVER_ORE, ModItems.DRAGON_SILVER));

@@ -115,6 +115,15 @@ public class ModItemGroups {
 
                     }).build());
 
+    public static final ItemGroup HATCH_DRAGONS_SPAWN_EGGS_GROUP = Registry.register(Registries.ITEM_GROUP,
+            Identifier.of(HatchDragons.MOD_ID, "hatch_dragons_spawn_eggs"),
+            FabricItemGroup.builder().icon(() -> new ItemStack(ModItems.COMMON_ROCKTAIL_SPAWN_EGG))
+                    .displayName(Text.translatable("itemgroup.hatchdragons.hatch_dragons_spawn_eggs"))
+                    .entries((displayContext, entries) -> {
+                        entries.add(ModItems.COMMON_ROCKTAIL_SPAWN_EGG);
+
+                    }).build());
+
     public static void registerItemGroups(){
         HatchDragons.LOGGER.info("Registering Item Groups for" + HatchDragons.MOD_ID);
     }

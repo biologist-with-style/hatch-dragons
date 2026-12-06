@@ -2,6 +2,7 @@
   "itemgroup.hatchdragons.hatch_dragons_blocks": "Hatch Dragons Blocks",
   "itemgroup.hatchdragons.hatch_dragons_items": "Hatch Dragons Items",
   "itemgroup.hatchdragons.hatch_dragons_tools": "Hatch Dragons Tools",
+  "itemgroup.hatchdragons.hatch_dragons_spawn_eggs": "Hatch Dragons Spawn Eggs",
 
   "block.hatchdragons.ancient_stone": "Ancient Stone",
   "block.hatchdragons.polished_ancient_stone": "Polished Ancient Stone",
@@ -84,5 +85,10 @@
   "item.hatchdragons.dragon_bismuth_pickaxe": "Dragon Bismuth Pickaxe",
   "item.hatchdragons.dragon_bismuth_shovel": "Dragon Bismuth Shovel",
   "item.hatchdragons.dragon_bismuth_axe": "Dragon Bismuth Axe",
-  "item.hatchdragons.dragon_bismuth_hoe": "Dragon Bismuth Hoe"
+  "item.hatchdragons.dragon_bismuth_hoe": "Dragon Bismuth Hoe",
+
+
+  "item.hatchdragons.common_rocktail_spawn_egg": "Common Rocktail Spawn Egg",
+
+  "entity.hatchdragons.common_rocktail": "Common Rocktail"
 }

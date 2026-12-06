@@ -12,7 +12,9 @@ import net.minecraft.util.Identifier;
 import net.minecraft.util.math.intprovider.UniformIntProvider;
 
 public class ModBlocks {
-
+    //===================================================
+    // Mod Stone Blocks and Variations Registrations
+    //===================================================
     public static final Block ANCIENT_STONE = registerBlock("ancient_stone",
             new Block(AbstractBlock.Settings.create().strength(4f)
                     .requiresTool().sounds(BlockSoundGroup.STONE)));
@@ -26,6 +28,9 @@ public class ModBlocks {
         new Block(AbstractBlock.Settings.create().strength(4f)
                 .requiresTool().sounds(BlockSoundGroup.STONE)));
 
+    //===================================================
+    // Mod Stone Non-blocks Registrations
+    //===================================================
     public static final Block ANCIENT_STONE_STAIRS = registerBlock("ancient_stone_stairs",
             new StairsBlock(ModBlocks.ANCIENT_STONE_BRICKS.getDefaultState(),
                     AbstractBlock.Settings.create().strength(3f).requiresTool()));
@@ -38,6 +43,9 @@ public class ModBlocks {
     public static final Block ANCIENT_STONE_WALL = registerBlock("ancient_stone_wall",
             new WallBlock(AbstractBlock.Settings.create().strength(3f).requiresTool()));
 
+    //===================================================
+    // Mod Stone Ores Registrations
+    //===================================================
     public static final Block DRAGON_IRON_ORE = registerBlock("dragon_iron_ore",
             new ExperienceDroppingBlock(UniformIntProvider.create(1,3),AbstractBlock.Settings.create().strength(3f)
                     .requiresTool().sounds(BlockSoundGroup.STONE)));
@@ -54,6 +62,9 @@ public class ModBlocks {
             new ExperienceDroppingBlock(UniformIntProvider.create(10,15),AbstractBlock.Settings.create().strength(8f)
                     .requiresTool().sounds(BlockSoundGroup.STONE)));
 
+    //===================================================
+    // Mod Deepslate Ores Registrations
+    //===================================================
     public static final Block DRAGON_IRON_DEEPSLATE_ORE = registerBlock("dragon_iron_deepslate_ore",
             new ExperienceDroppingBlock(UniformIntProvider.create(1,3),AbstractBlock.Settings.create().strength(4.5f)
                     .requiresTool().sounds(BlockSoundGroup.DEEPSLATE)));
@@ -70,6 +81,9 @@ public class ModBlocks {
             new ExperienceDroppingBlock(UniformIntProvider.create(10,15),AbstractBlock.Settings.create().strength(9.5f)
                     .requiresTool().sounds(BlockSoundGroup.DEEPSLATE)));
 
+    //===================================================
+    // Mod Ore "Storage" Blocks Registrations
+    //===================================================
     public static final Block DRAGON_IRON_BLOCK = registerBlock("dragon_iron_block",
             new Block(AbstractBlock.Settings.create().strength(3f)
                     .requiresTool().sounds(BlockSoundGroup.METAL)));
@@ -86,6 +100,9 @@ public class ModBlocks {
             new Block(AbstractBlock.Settings.create().strength(8f)
                     .requiresTool().sounds(BlockSoundGroup.AMETHYST_BLOCK)));
 
+    //===================================================
+    // Plants and Vegetation Registrations
+    //===================================================
     public static final Block DRAGON_FRUIT_TREE_BLOCK =
             registerBlock(
                     "dragon_fruit_tree_block",
@@ -98,6 +115,9 @@ public class ModBlocks {
                     )
             );
 
+    //===================================================
+    // Registration Methods
+    //===================================================
     private static Block registerBlock(String name, Block block){
         registerBlockItem(name, block);
         return Registry.register(Registries.BLOCK, Identifier.of(HatchDragons.MOD_ID, name), block);

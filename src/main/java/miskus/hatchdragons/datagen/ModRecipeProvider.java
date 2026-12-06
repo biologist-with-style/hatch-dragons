@@ -24,7 +24,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
     @Override
     public void generate(RecipeExporter exporter) {
-
+        //===================================================
+        // Furnace and Blast Furnace Recipes
+        //===================================================
         List<ItemConvertible> DRAGON_IRON_SMELTABLES = List.of(ModBlocks.DRAGON_IRON_ORE, ModBlocks.DRAGON_IRON_DEEPSLATE_ORE);
         offerSmelting(exporter, DRAGON_IRON_SMELTABLES, RecipeCategory.MISC, ModItems.DRAGON_IRON, 0.25f, 200, "dragon_iron");
         offerBlasting(exporter, DRAGON_IRON_SMELTABLES, RecipeCategory.MISC, ModItems.DRAGON_IRON, 0.25f, 100, "dragon_iron");
@@ -45,19 +47,26 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         List<ItemConvertible> DRAGON_BISMUTH_SMELTABLES = List.of(ModBlocks.DRAGON_BISMUTH_ORE, ModBlocks.DRAGON_BISMUTH_DEEPSLATE_ORE);
         offerSmelting(exporter, DRAGON_BISMUTH_SMELTABLES, RecipeCategory.MISC, ModItems.DRAGON_BISMUTH, 1.f, 275, "dragon_bismuth");
         offerBlasting(exporter, DRAGON_BISMUTH_SMELTABLES, RecipeCategory.MISC, ModItems.DRAGON_BISMUTH, 1.f, 150, "dragon_bismuth");
-
+        //===================================================
+        // Seed recipes
+        //===================================================
         ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.DRAGON_FRUIT_SEEDS, 2)
                         .input(ModItems.DRAGON_FRUIT)
                                 .criterion(hasItem(ModItems.DRAGON_FRUIT), conditionsFromItem(ModItems.DRAGON_FRUIT))
                                         .offerTo(exporter);
 
-
+        //===================================================
+        // Ore "Storage" blocks recipes
+        //===================================================
         offerStorageBlockRecipe(exporter, ModItems.DRAGON_IRON, ModBlocks.DRAGON_IRON_BLOCK);
         offerStorageBlockRecipe(exporter, ModItems.DRAGON_BRONZE, ModBlocks.DRAGON_BRONZE_BLOCK);
         offerStorageBlockRecipe(exporter, ModItems.DRAGON_SILVER, ModBlocks.DRAGON_SILVER_BLOCK);
         offerStorageBlockRecipe(exporter, ModItems.DRAGON_GOLD, ModBlocks.DRAGON_GOLD_BLOCK);
         offerStorageBlockRecipe(exporter, ModItems.DRAGON_BISMUTH, ModBlocks.DRAGON_BISMUTH_BLOCK);
 
+        //===================================================
+        // Sword recipes
+        //===================================================
         offerSwordRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_SWORD);
         offerSwordRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_SWORD);
         offerSwordRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_SWORD);
@@ -66,6 +75,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerSwordRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_SWORD);
         offerSwordRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_SWORD);
 
+        //===================================================
+        // Pickaxe recipes
+        //===================================================
         offerPickaxeRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_PICKAXE);
         offerPickaxeRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_PICKAXE);
         offerPickaxeRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_PICKAXE);
@@ -74,6 +86,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerPickaxeRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_PICKAXE);
         offerPickaxeRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_PICKAXE);
 
+        //===================================================
+        // Shovel recipes
+        //===================================================
         offerShovelRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_SHOVEL);
         offerShovelRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_SHOVEL);
         offerShovelRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_SHOVEL);
@@ -82,6 +97,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerShovelRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_SHOVEL);
         offerShovelRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_SHOVEL);
 
+        //===================================================
+        // Axe recipes
+        //===================================================
         offerAxeRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_AXE);
         offerAxeRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_AXE);
         offerAxeRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_AXE);
@@ -90,6 +108,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerAxeRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_AXE);
         offerAxeRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_AXE);
 
+        //===================================================
+        // Hoe recipes
+        //===================================================
         offerHoeRecipe(exporter, ModItems.COMMON_SCALE, ModItems.COMMON_SCALE_HOE);
         offerHoeRecipe(exporter, ModItems.RADIANT_SCALE, ModItems.RADIANT_SCALE_HOE);
         offerHoeRecipe(exporter, ModItems.DRAGON_IRON, ModItems.DRAGON_IRON_HOE);
@@ -98,11 +119,10 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerHoeRecipe(exporter, ModItems.DRAGON_GOLD, ModItems.DRAGON_GOLD_HOE);
         offerHoeRecipe(exporter, ModItems.DRAGON_BISMUTH, ModItems.DRAGON_BISMUTH_HOE);
 
-
-
-
     }
-
+    //===================================================
+    //Recipe Templates
+    //===================================================
     private void offerStorageBlockRecipe(
             RecipeExporter exporter,
             ItemConvertible material,
